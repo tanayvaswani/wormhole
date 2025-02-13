@@ -1,11 +1,25 @@
+import { MoveRight } from "lucide-react";
+
+import { Button } from "../ui/button";
+
 const HeroSection = () => {
   return (
-    <div className="w-full flex items-center justify-center">
-      {/* Headline */}
-      <div></div>
+    <div className="flex flex-col gap-3 items-start w-full">
+      <h1 className="text-3xl md:text-5xl font-semibold text-zinc-800">
+        Prompt Brain for Everyone
+      </h1>
+      <p className="text-zinc-600 text-base md:text-lg">
+        Say no to Google Sheets, Notion Documents, etc. to manage your prompts.
+        Prompt Brain is a simple, easy-to-use, and powerful tool to manage your
+        prompts.
+      </p>
 
-      {/* Relevant Image */}
-      <div></div>
+      <div className="flex gap-3 mt-6">
+        <Button>
+          Get Started <MoveRight className="h-4 w-4 ml-1" />
+        </Button>
+        <Button variant="outline">Learn More</Button>
+      </div>
     </div>
   );
 };
