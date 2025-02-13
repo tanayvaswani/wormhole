@@ -1,3 +1,4 @@
+import FeaturesSection from "@/components/sections/features";
 import HeroSection from "@/components/sections/hero";
 import Navbar from "@/components/sections/navbar";
 
@@ -7,7 +8,7 @@ const HomePage = () => {
       <Navbar />
       <HeroSection />
       {/* <PoweredBySection */}
-      {/* <FeaturesSection /> */}
+      <FeaturesSection />
       {/* <TutorialSection /> */}
       {/* <CTASection /> */}
     </div>
