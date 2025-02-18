@@ -1,4 +1,5 @@
-import { MoveRight } from "lucide-react";
+import { Cog } from "lucide-react";
+
 import { Button } from "../ui/button";
 
 const Navbar = () => {
@@ -11,11 +12,11 @@ const Navbar = () => {
 
         <div className="flex gap-3">
           <Button variant="outline" size={"sm"}>
-            Platform
+            Contact Us
           </Button>
           <Button size={"sm"} variant={"cta"}>
-            Get Started
-            <MoveRight className="h-4 w-4" />
+            Request Demo
+            <Cog className="h-4 w-4" />
           </Button>
         </div>
       </div>

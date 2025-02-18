@@ -1,4 +1,4 @@
-import { MoveRight } from "lucide-react";
+import { Cog, MoveRight } from "lucide-react";
 
 import { Button } from "../ui/button";
 
@@ -16,10 +16,10 @@ const HeroSection = () => {
 
       <div className="flex gap-3 mt-6">
         <Button variant={"cta"} size={"cta"}>
-          Get Started <MoveRight className="h-4 w-4 ml-1" />
+          Request Demo <Cog className="h-4 w-4" />
         </Button>
         <Button variant="outline" className="h-10">
-          Learn More
+          Learn More <MoveRight className="h-4 w-4" />
         </Button>
       </div>
     </div>
